@@ -75,6 +75,6 @@ These notes are written for **educational purposes only** and are based on perso
 
 # Author
 
-**Nurjahan Smrity**
+**Nur Jahan Smrity**
 Computer Science & Engineering Student
 Learning Full Stack SQA and Cybersecurity concepts
